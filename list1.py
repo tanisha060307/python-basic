@@ -1,6 +1,5 @@
 num = list(map(int,input("enter numbers: ").split()))
-element = int(input("enter element to search: "))
-if element in num:
-    print("element exists") 
-else:
-    print("element does not exist")      
+element = int(input("enter element to insert: "))
+pos = int(input("enter position to insert: "))
+num.insert(pos, element)
+print("updated list is: ", num)

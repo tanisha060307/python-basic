@@ -9,10 +9,10 @@ t2 =()
 for i in t1:
     if i%2==0:
         t2 += (i,)
-    print("even values:",t2)
+print("even values:",t2)
 # concatenate another tuple t3 with t1 and t2
 t3 =(11,13,15)
-t4 =t1 + t2+ t3
+t4 =t1 +t3
 print("concatenated tuple:",t4)
 
 #find max and min values
